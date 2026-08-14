@@ -1,0 +1,6 @@
+{
+  "name": "Private News Summarizer",
+  "description": "iPhone最適化・履歴を一切残さない完全プライベートな最新ニュース自動要約アプリ。ダークモードとアイケアUI対応。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
